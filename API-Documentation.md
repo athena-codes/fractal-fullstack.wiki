@@ -230,10 +230,11 @@ Creates a new goal for a user.
 ```json
 {
   "id": "987654321",
-  "name": "Example Goal",
+  "title": "Example Goal",
   "description": "This is an example goal.",
-  "due_date": "2023-06-30",
-  "user_id": "123456789",
+  "end_date": "2023-07-18",
+  "timeframe": "1 month"
+  "progress": "20%"
   "created_at": "06/19/2023",
   "updated_at": "06/19/2023"
 }
@@ -261,10 +262,11 @@ Retrieves details of a specific goal.
 ```json
 {
   "id": "987654321",
-  "name": "Example Goal",
+  "title": "Example Goal",
   "description": "This is an example goal.",
-  "due_date": "2023-06-30",
-  "user_id": "123456789",
+  "end_date": "2023-07-18",
+  "timeframe": "1 month"
+  "progress": "20%"
   "created_at": "06/19/2023",
   "updated_at": "06/19/2023"
 }
@@ -289,7 +291,7 @@ Updates details of a specific goal.
     {
       "name": "Updated Goal",
       "description": "This is an updated goal.",
-      "due_date": "2023-07-15"
+      "end_date": "2023-07-15"
     }
     ```
 
@@ -302,11 +304,12 @@ Updates details of a specific goal.
 
 ```json
 {
-  "id": "987654321",
-  "name": "Updated Goal",
+   "id": "987654321",
+  "title": "Updated Goal",
   "description": "This is an updated goal.",
-  "due_date": "2023-07-15",
-  "user_id": "123456789",
+  "end_date": "2023-07-18",
+  "timeframe": "1 month"
+  "progress": "20%"
   "created_at": "06/19/2023",
   "updated_at": "06/19/2023"
 }
@@ -353,22 +356,24 @@ Retrieves all goals associated with a specific user.
 ```json
 [
   {
-    "id": "goal_id_1",
-    "name": "Goal 1",
-    "description": "This is goal 1",
-    "due_date": "2023-06-30",
-    "user_id": "user_id_1",
-    "created_at": "06/19/2023",
-    "updated_at": "06/19/2023"
+     "id": "987654321",
+  "title": "Example Goal",
+  "description": "This is an example goal.",
+  "end_date": "2023-07-18",
+  "timeframe": "1 month"
+  "progress": "20%"
+  "created_at": "06/19/2023",
+  "updated_at": "06/19/2023"
   },
   {
-    "id": "goal_id_2",
-    "name": "Goal 2",
-    "description": "This is goal 2",
-    "due_date": "2023-07-15",
-    "user_id": "user_id_1",
-    "created_at": "06/19/2023",
-    "updated_at": "06/19/2023"
+   "id": "987654322",
+  "title": "Example Goal 2",
+  "description": "This is an example goal 2.",
+  "end_date": "2023-07-18",
+  "timeframe": "1 month"
+  "progress": "20%"
+  "created_at": "06/19/2023",
+  "updated_at": "06/19/2023"
   }
 ]
 ```
