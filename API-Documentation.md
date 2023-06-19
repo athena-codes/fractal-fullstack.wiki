@@ -162,7 +162,7 @@ Authenticate and log in a user.
       "created_at": "06/15/2023",
       "updated_at": "06/15/2023"
     }
-   ```
+    ```
 
 * Error Response: Invalid credentials
 
@@ -194,4 +194,47 @@ Authenticate and log in a user.
     ]
     }
     ```
+
+## Goal Endpoints
+### Create a New Goal
+
+Creates a new goal for a user.
+
+* Require Authentication: Yes
+* Require Authorization: No
+
+* Request
+
+  * Method: POST
+  * URL: /api/goals
+  * Headers:
+     * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "name": "Example Goal",
+      "description": "This is an example goal.",
+      "due_date": "2023-06-30",
+      "user_id": "123456789"
+    }
+    ```
+
+* Successful Response
+
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Response Body:
+
+```json
+{
+  "id": "987654321",
+  "name": "Example Goal",
+  "description": "This is an example goal.",
+  "due_date": "2023-06-30",
+  "user_id": "123456789",
+  "created_at": "06/19/2023",
+  "updated_at": "06/19/2023"
+}
 
