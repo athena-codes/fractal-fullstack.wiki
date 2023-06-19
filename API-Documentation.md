@@ -761,4 +761,260 @@ Retrieves all reminders associated with a specific user.
 }
 ```
 
+# Daily Planner Endpoints
+### Get Daily Planner for a Specific Date
+
+Retrieves the daily planner for a specific date.
+
+* Require Authentication: Yes
+* Require Authorization: No
+
+* Request
+
+  * Method: GET
+  * URL: /api/daily-planner/{date}
+
+* Successful Response
+
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Response Body:
+
+```json
+{
+  "date": "2023-06-19",
+  "slots": [
+    {
+      "id": 123,
+      "start_time": "09:00",
+      "end_time": "10:00",
+      "created_at": "2023-06-19 08:00:00",
+      "updated_at": "2023-06-19 08:00:00"
+    },
+    {
+      "id": 456,
+      "start_time": "10:00",
+      "end_time": "11:00",
+      "created_at": "2023-06-19 09:00:00",
+      "updated_at": "2023-06-19 09:00:00"
+    }
+  ]
+}
+```
+
+### Get Time Slots for a Specific Daily Planner
+
+Retrieves the time slots for a specific daily planner.
+
+* Require Authentication: Yes
+* Require Authorization: No
+
+* Request
+
+  * Method: GET
+  * URL: /api/daily-planner/{date}/slots
+
+* Successful Response
+
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Response Body:
+
+```json
+{
+  "date": "2023-06-19",
+  "slots": [
+    {
+      "id": 123,
+      "start_time": "09:00",
+      "end_time": "10:00",
+      "created_at": "2023-06-19 08:00:00",
+      "updated_at": "2023-06-19 08:00:00"
+    },
+    {
+      "id": 456,
+      "start_time": "10:00",
+      "end_time": "11:00",
+      "created_at": "2023-06-19 09:00:00",
+      "updated_at": "2023-06-19 09:00:00"
+    }
+  ]
+}
+```
+
+### Add a To-Do to the Daily Planner for a Specific Date
+
+Adds a to-do to the daily planner for a specific date.
+
+* Require Authentication: Yes
+* Require Authorization: No
+
+* Request
+
+  * Method: POST
+  * URL: /api/daily-planner/{date}/todos
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "name": "Example To-Do",
+      "priority": 1,
+      "time_slot": "10:00-11:00",
+      "description": "This is an example to-do.",
+      "notes": "Additional notes for the to-do"
+    }
+    ```
+
+* Successful Response
+
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Response Body:
+
+```json
+{
+  "id": 123,
+  "name": "Example To-Do",
+  "priority": 1,
+  "time_slot": "10:00-11:00",
+  "description": "This is an example to-do.",
+  "notes": "Additional notes for the to-do",
+  "created_at": "2023-06-19 09:00:00",
+  "updated_at": "2023-06-19 09:00:00"
+}
+```
+
+### Update a To-Do in the Daily Planner
+
+Updates a to-do in the daily planner.
+
+* Require Authentication: Yes
+* Require Authorization: No
+
+* Request
+
+  * Method: PUT
+  * URL: /api/daily-planner/todos/{todo_id}
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "name": "Updated To-Do",
+      "priority": 2,
+      "time_slot": "09:00-10:00",
+      "description": "This is an updated to-do.",
+      "notes": "Additional notes for the updated to-do"
+    }
+    ```
+
+* Successful Response
+
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Response Body:
+
+```json
+{
+  "id": 123,
+  "name": "Updated To-Do",
+  "priority": 2,
+  "time_slot": "09:00-10:00",
+  "description": "This is an updated to-do.",
+  "notes": "Additional notes for the updated to-do",
+  "created_at": "2023-06-19 09:00:00",
+  "updated_at": "2023-06-19 10:00:00"
+}
+```
+
+### Remove a To-Do from the Daily Planner
+
+Removes a to-do from the daily planner.
+
+* Require Authentication: Yes
+* Require Authorization: No
+
+* Request
+
+  * Method: DELETE
+  * URL: /api/daily-planner/todos/{todo_id}
+
+* Successful Response
+
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Response Body:
+
+```json
+{
+  "message": "To-Do successfully removed from the daily planner."
+}
+```
+
+### Mark a To-Do as Completed in the Daily Planner
+
+Marks a to-do as completed in the daily planner.
+
+* Require Authentication: Yes
+* Require Authorization: No
+
+* Request
+
+  * Method: PUT
+  * URL: /api/daily-planner/todos/{todo_id}/completed
+
+* Successful Response
+
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Response Body:
+
+```json
+{
+  "message": "To-Do successfully marked as completed in the daily planner."
+}
+```
+
+### Set a Reminder for a To-Do in the Daily Planner
+
+Sets a reminder for a to-do in the daily planner.
+
+* Require Authentication: Yes
+* Require Authorization: No
+
+* Request
+
+  * Method: PUT
+  * URL: /api/daily-planner/todos/{todo_id}/reminder
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "reminder_time": "2023-06-19 12:00:00"
+    }
+    ```
+
+* Successful Response
+
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Response Body:
+
+```json
+{
+  "message": "Reminder set successfully for the to-do in the daily planner."
+}
+```
 
