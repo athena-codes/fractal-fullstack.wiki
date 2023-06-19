@@ -152,16 +152,16 @@ Authenticate and log in a user.
   * Response Body:
     ```json
    {
-    "name": "Demo User",
-    "username": "demouser"
-    "email": "demo_user@gmail.com",
-    "password": "password",
-    "dark_mode_enabled": "true",
-    "profile_picture_url": "example.jpg"
-    "created_at": "06/15/2023",
-    "updated_at": "06/15/2023"
+      "name": "Demo User",
+      "username": "demouser"
+      "email": "demo_user@gmail.com",
+      "password": "password",
+      "dark_mode_enabled": "true",
+      "profile_picture_url": "example.jpg"
+      "created_at": "06/15/2023",
+      "updated_at": "06/15/2023"
    }
-  ```
+   ```
 
 * Error Response: Invalid credentials
 
