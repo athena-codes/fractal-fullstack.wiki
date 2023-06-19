@@ -1,6 +1,6 @@
  Fractal
  ================
-a daily planner and long term goal tracking application
+ ## a daily planner and long term goal tracking application
 
 
 
