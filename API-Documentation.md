@@ -1,272 +1,195 @@
-Log In a User
+# Fractal
+
+
+
+##  User Authentication and Authorization
+### All endpoints that require authentication
+
+All endpoints that require a current user to be logged in.
+
+* Request: Endpoints that require authentication
+
+ *  Error Response: Require authentication
+
+    * Status Code: 401
+    * Headers:
+      * Content-Type: application/json
+    * Body:
+
+    ```json
+    {
+    "message": "Authentication required",
+    "statusCode": 401
+    }
+    ```
+
+### All endpoints that require proper authorization
+
+All endpoints that require authentication and the current user does not have the correct role(s) or permission(s).
+
+* Request: Endpoints that require proper authorization
+
+* Error Response: Require proper authorization
+
+  * Status Code: 403
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+    "message": "Forbidden",
+    "statusCode": 403
+    }
+    ```
+
+##  User Endpoints
+###  Sign Up a User
+
+Creates a new user, logs them in as the current user, and returns the current user's information.
+
+* Require Authentication: No
+* Require Authorization: No
+
+* Request
+
+  * Method: POST
+  * URL: /api/auth/signup
+  * Headers:
+     * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+    "name": "Demo User",
+    "username": "demouser"
+    "email": "demo_user@gmail.com",
+    "password": "password",
+    "dark_mode_enabled": "true",
+    "profile_picture_url": "example.jpg"
+    }
+    ```
+* Successful Response
+
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Response Body:
+
+```json
+{
+    "name": "Demo User",
+    "username": "demouser"
+    "email": "demo_user@gmail.com",
+    "password": "password",
+    "dark_mode_enabled": "true",
+    "profile_picture_url": "example.jpg"
+    "created_at": "06/15/2023",
+    "updated_at": "06/15/2023"
+}
+```
+
+* Error Response: User already exists with the specified email
+
+  * Status Code: 403
+  * Headers:
+    * Content-Type: application/json
+  * Response Body:
+
+    ```json
+    {
+    "message": "User already exists",
+    "statusCode": 403,
+    "errors": {
+        "email": "User with that email already exists"
+    }
+    }
+    ```
+
+* Error Response: Body validation errors
+
+  * Status Code: 400
+  * Headers:
+    * Content-Type: application/json
+  * Response Body:
+
+    ```json
+    {
+    "errors": {
+        "firstName": "First Name is required",
+        "lastName": "Last Name is required",
+        "email": "Invalid email address"
+    }
+    }
+    ```
+
+###  Log In a User
+
 Authenticate and log in a user.
 
-Require Authentication: No
+* Require Authentication: No
+* Require Authorization: No
 
-Require Authorization: No
+* Request
 
-Request
+  * Method: POST
+  * URL: /api/login
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+    ```json
+    {
+    "credential": "demouser",
+    "password": "password"
+    }
+    ```
 
-Method: POST
-URL: /api/login
-Headers:
-Content-Type: application/json
-Body:
-json
-Copy code
-{
-  "email": "john.smith@gmail.com",
-  "password": "secret password"
-}
-Successful Response
+* Successful Response
 
-Status Code: 200
-Headers:
-Content-Type: application/json
-Response Body:
-json
-Copy code
-{
-  "assigned_tasks": [
-    1
-  ],
-  "comments": [
-    2
-  ],
-  "created_at": "05/31/2023",
-  "email": "marnie@aa.io",
-  "firstName": "Marnie",
-  "id": 2,
-  "lastName": "Johnson",
-  "owned_projects": [
-    2
-  ],
-  "owned_tasks": [
-    2
-  ],
-  "owned_teams": [
-    2
-  ],
-  "user_teams": []
-}
-Error Response: Invalid credentials
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Response Body:
+    ```json
+   {
+    "name": "Demo User",
+    "username": "demouser"
+    "email": "demo_user@gmail.com",
+    "password": "password",
+    "dark_mode_enabled": "true",
+    "profile_picture_url": "example.jpg"
+    "created_at": "06/15/2023",
+    "updated_at": "06/15/2023"
+   }
+    ```
 
-Status Code: 401
+* Error Response: Invalid credentials
 
-Headers:
+  * Status Code: 401
+  * Headers:
+    * Content-Type: application/json
+  * Response Body:
 
-Content-Type: application/json
-Response Body:
+    ```json
+    {
+    "errors": [
+        "password : Invalid credentials."
+    ]
+    }
+    ```
 
-json
-Copy code
-{
-  "errors": [
-    "password : Invalid credentials."
-  ]
-}
-Error response: Body validation errors
+* Error response: Body validation errors
 
-Status Code: 400
+  * Status Code: 400
+  * Headers:
+    * Content-Type: application/json
+  * Response Body:
 
-Headers:
-
-Content-Type: application/json
-Response Body:
-
-json
-Copy code
-{
-  "errors": [
-    "email : Email is required.",
-    "password : Password is required."
-  ]
-}
-Create a New User
-Create a new user.
-
-Require Authentication: No
-
-Require Authorization: No
-
-Request
-
-Method: POST
-URL: /api/users
-Headers:
-Content-Type: application/json
-Body:
-json
-Copy code
-{
-  "email": "john.doe@example.com",
-  "password": "secretpassword",
-  "firstName": "John",
-  "lastName": "Doe"
-}
-Successful Response
-
-Status Code: 201
-Headers:
-Content-Type: application/json
-Response Body:
-json
-Copy code
-{
-  "id": 1,
-  "email": "john.doe@example.com",
-  "firstName": "John",
-  "lastName": "Doe",
-  "created_at": "2023-06-16T12:00:00Z",
-  "updated_at": "2023-06-16T12:00:00Z"
-}
-Error Response: Invalid input
-
-Status Code: 400
-
-Headers:
-
-Content-Type: application/json
-Response Body:
-
-json
-Copy code
-{
-  "errors": [
-    "email : Email is required.",
-    "password : Password is required."
-  ]
-}
-Get User Details
-Retrieve details of a user.
-
-Require Authentication: Yes
-
-Require Authorization: Yes
-
-Request
-
-Method: GET
-URL: /api/users/{user_id}
-Headers:
-Authorization: Bearer {access_token}
-Successful Response
-
-Status Code: 200
-Headers:
-Content-Type: application/json
-Response Body:
-json
-Copy code
-{
-  "id": 1,
-  "email": "john.doe@example.com",
-  "firstName": "John",
-  "lastName": "Doe",
-  "created_at": "2023-06-16T12:00:00Z",
-  "updated_at": "2023-06-16T12:00:00Z"
-}
-Error Response: User not found
-
-Status Code: 404
-
-Headers:
-
-Content-Type: application/json
-Response Body:
-
-json
-Copy code
-{
-  "errors": [
-    "User not found."
-  ]
-}
-Update User Details
-Update details of a user.
-
-Require Authentication: Yes
-
-Require Authorization: Yes
-
-Request
-
-Method: PUT
-URL: /api/users/{user_id}
-Headers:
-Authorization: Bearer {access_token}
-Content-Type: application/json
-Body:
-json
-Copy code
-{
-  "email": "newemail@example.com",
-  "firstName": "New First Name",
-  "lastName": "New Last Name"
-}
-Successful Response
-
-Status Code: 200
-Headers:
-Content-Type: application/json
-Response Body:
-json
-Copy code
-{
-  "id": 1,
-  "email": "newemail@example.com",
-  "firstName": "New First Name",
-  "lastName": "New Last Name",
-  "created_at": "2023-06-16T12:00:00Z",
-  "updated_at": "2023-06-17T10:30:00Z"
-}
-Error Response: User not found
-
-Status Code: 404
-
-Headers:
-
-Content-Type: application/json
-Response Body:
-
-json
-Copy code
-{
-  "errors": [
-    "User not found."
-  ]
-}
-Delete a User
-Delete a user.
-
-Require Authentication: Yes
-
-Require Authorization: Yes
-
-Request
-
-Method: DELETE
-URL: /api/users/{user_id}
-Headers:
-Authorization: Bearer {access_token}
-Successful Response
-
-Status Code: 204
-Headers:
-Content-Type: application/json
-Error Response: User not found
-
-Status Code: 404
-
-Headers:
-
-Content-Type: application/json
-Response Body:
-
-json
-Copy code
-{
-  "errors": [
-    "User not found."
-  ]
-}
+    ```json
+    {
+    "errors": [
+        "email : Email is required.",
+        "password : Password is required."
+    ]
+    }
+    ```
