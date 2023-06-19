@@ -238,3 +238,33 @@ Creates a new goal for a user.
   "updated_at": "06/19/2023"
 }
 
+### Get goal details
+
+Retrieves details of a specific goal.
+
+- **Require Authentication**: Yes
+- **Require Authorization**: No
+
+**Request**
+
+- **Method**: GET
+- **URL**: `/api/goals/{goal_id}`
+
+**Successful Response**
+
+- **Status Code**: 200
+- **Headers**:
+  - Content-Type: application/json
+- **Response Body**:
+
+```json
+{
+  "id": "987654321",
+  "name": "Example Goal",
+  "description": "This is an example goal.",
+  "due_date": "2023-06-30",
+  "user_id": "123456789",
+  "created_at": "06/19/2023",
+  "updated_at": "06/19/2023"
+}
+
