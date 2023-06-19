@@ -237,6 +237,7 @@ Creates a new goal for a user.
   "created_at": "06/19/2023",
   "updated_at": "06/19/2023"
 }
+```
 
 ### Get goal details
 
@@ -267,4 +268,5 @@ Retrieves details of a specific goal.
   "created_at": "06/19/2023",
   "updated_at": "06/19/2023"
 }
+```
 
