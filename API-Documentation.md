@@ -270,3 +270,106 @@ Retrieves details of a specific goal.
 }
 ```
 
+### Update Goal Details
+
+Updates details of a specific goal.
+
+* Require Authentication: Yes
+* Require Authorization: No
+
+* Request
+
+  * Method: PUT
+  * URL: /api/goals/{goal_id}
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "name": "Updated Goal",
+      "description": "This is an updated goal.",
+      "due_date": "2023-07-15"
+    }
+    ```
+
+* Successful Response
+
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Response Body:
+
+```json
+{
+  "id": "987654321",
+  "name": "Updated Goal",
+  "description": "This is an updated goal.",
+  "due_date": "2023-07-15",
+  "user_id": "123456789",
+  "created_at": "06/19/2023",
+  "updated_at": "06/19/2023"
+}
+```
+### Delete a Goal
+
+Deletes a specific goal.
+
+* Require Authentication: Yes
+* Require Authorization: No
+
+* Request
+
+  * Method: DELETE
+  * URL: /api/goals/{goal_id}
+
+* Successful Response
+
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+
+
+
+### Get All Goals for a User
+
+Retrieves all goals associated with a specific user.
+
+* Require Authentication: Yes
+* Require Authorization: No
+
+* Request
+
+  * Method: GET
+  * URL: /api/users/{user_id}/goals
+
+* Successful Response
+
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Response Body:
+
+```json
+[
+  {
+    "id": "goal_id_1",
+    "name": "Goal 1",
+    "description": "This is goal 1",
+    "due_date": "2023-06-30",
+    "user_id": "user_id_1",
+    "created_at": "06/19/2023",
+    "updated_at": "06/19/2023"
+  },
+  {
+    "id": "goal_id_2",
+    "name": "Goal 2",
+    "description": "This is goal 2",
+    "due_date": "2023-07-15",
+    "user_id": "user_id_1",
+    "created_at": "06/19/2023",
+    "updated_at": "06/19/2023"
+  }
+]
+```
+
