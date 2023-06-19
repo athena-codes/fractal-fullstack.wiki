@@ -1,4 +1,4 @@
-# Fractal
+# Fractal - a daily planner and long term goal tracking application
 
 
 
@@ -378,3 +378,219 @@ Retrieves all goals associated with a specific user.
 ]
 ```
 
+## To-Do Endpoints
+### Create a New To-Do
+
+Creates a new to-do item.
+
+* Require Authentication: Yes
+* Require Authorization: No
+
+* Request
+
+  * Method: POST
+  * URL: /api/todos
+  * Headers:
+     * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "name": "Example To-Do",
+      "priority": 2,
+      "time_slot": "10:00 AM - 11:00 AM",
+      "description": "This is an example to-do item.",
+      "notes": "Remember to complete the task on time.",
+      "reminder": true,
+      "completed": false,
+      "goal_id": 123,
+      "daily_planner_slot_id": 456
+    }
+    ```
+
+* Successful Response
+
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Response Body:
+
+    ```json
+    {
+      "id": 789,
+      "name": "Example To-Do",
+      "priority": 2,
+      "time_slot": "10:00 AM - 11:00 AM",
+      "description": "This is an example to-do item.",
+      "notes": "Remember to complete the task on time.",
+      "reminder": true,
+      "completed": false,
+      "goal_id": 123,
+      "daily_planner_slot_id": 456,
+      "created_at": "2023-06-19 10:30:00",
+      "updated_at": "2023-06-19 10:30:00"
+    }
+    ```
+
+### Get To-Do Details
+
+Retrieves details of a specific to-do item.
+
+* Require Authentication: Yes
+* Require Authorization: No
+
+* Request
+
+  * Method: GET
+  * URL: /api/todos/{todo_id}
+
+* Successful Response
+
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Response Body:
+
+```json
+{
+  "id": 789,
+  "name": "Example To-Do",
+  "priority": 2,
+  "time_slot": "10:00 AM - 11:00 AM",
+  "description": "This is an example to-do item.",
+  "notes": "Remember to complete the task on time.",
+  "reminder": true,
+  "completed": false,
+  "goal_id": 123,
+  "daily_planner_slot_id": 456,
+  "created_at": "2023-06-19 10:30:00",
+  "updated_at": "2023-06-19 10:30:00"
+}
+```
+
+### Update To-Do Details
+
+Updates the details of a specific to-do item.
+
+* Require Authentication: Yes
+* Require Authorization: No
+
+* Request
+
+  * Method: PUT
+  * URL: /api/todos/{todo_id}
+  * Headers:
+     * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "name": "Updated To-Do",
+      "priority": 3,
+      "time_slot": "9:00 AM - 10:00 AM",
+      "description": "This is an updated to-do item.",
+      "notes": "Remember to complete the task on time.",
+      "reminder": true,
+      "completed": false,
+      "goal_id": 123,
+      "daily_planner_slot_id": 456
+    }
+    ```
+
+* Successful Response
+
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Response Body:
+
+    ```json
+    {
+      "id": 789,
+      "name": "Updated To-Do",
+      "priority": 3,
+      "time_slot": "9:00 AM - 10:00 AM",
+      "description": "This is an updated to-do item.",
+      "notes": "Remember to complete the task on time.",
+      "reminder": true,
+      "completed": false,
+      "goal_id": 123,
+      "daily_planner_slot_id": 456,
+      "created_at": "2023-06-19 10:30:00",
+      "updated_at": "2023-06-19 11:30:00"
+    }
+    ```
+### Delete a To-Do
+
+Deletes a specific to-do item.
+
+* Require Authentication: Yes
+* Require Authorization: No
+
+* Request
+
+  * Method: DELETE
+  * URL: /api/todos/{todo_id}
+
+* Successful Response
+
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Response Body:
+
+```json
+{
+  "message": "To-Do with ID 789 has been deleted successfully."
+}
+```
+### Get All To-Dos for a Specific Goal
+
+Retrieves all to-do items associated with a specific goal.
+
+* Require Authentication: Yes
+* Require Authorization: No
+
+* Request
+
+  * Method: GET
+  * URL: /api/goals/{goal_id}/todos
+
+* Successful Response
+
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Response Body:
+
+```json
+{
+  "goal_id": 123,
+  "todos": [
+    {
+      "id": 789,
+      "name": "Example To-Do 1",
+      "priority": 2,
+      "time_slot": "10:00 AM - 11:00 AM",
+      "description": "This is an example to-do item 1.",
+      "notes": "Remember to complete the task on time.",
+      "reminder": true,
+      "completed": false,
+      "created_at": "2023-06-19 10:30:00",
+      "updated_at": "2023-06-19 10:30:00"
+    },
+    {
+      "id": 987,
+      "name": "Example To-Do 2",
+      "priority": 1,
+      "time_slot": "2:00 PM - 3:00 PM",
+      "description": "This is an example to-do item 2.",
+      "notes": "Complete the task before the deadline.",
+      "reminder": false,
+      "completed": true,
+      "created_at": "2023-06-19 11:30:00",
+      "updated_at": "2023-06-19 11:30:00"
+    }
+  ]
+}
+```
