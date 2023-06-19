@@ -594,3 +594,171 @@ Retrieves all to-do items associated with a specific goal.
   ]
 }
 ```
+
+# Reminder Endpoints 
+### Create a New Reminder
+
+Creates a new reminder for a specific to-do item.
+
+* Require Authentication: Yes
+* Require Authorization: No
+
+* Request
+
+  * Method: POST
+  * URL: /api/reminders
+  * Headers:
+     * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "todo_id": 789
+    }
+    ```
+
+* Successful Response
+
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Response Body:
+
+```json
+{
+  "id": 123,
+  "todo_id": 789,
+  "created_at": "2023-06-19 12:00:00",
+  "updated_at": "2023-06-19 12:00:00"
+}
+```
+
+### Get Reminder Details
+
+Retrieves the details of a specific reminder.
+
+* Require Authentication: Yes
+* Require Authorization: No
+
+* Request
+
+  * Method: GET
+  * URL: /api/reminders/{reminder_id}
+
+* Successful Response
+
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Response Body:
+
+```json
+{
+  "id": 123,
+  "todo_id": 789,
+  "created_at": "2023-06-19 12:00:00",
+  "updated_at": "2023-06-19 12:00:00"
+}
+```
+
+### Update Reminder Details
+
+Updates the details of a specific reminder.
+
+* Require Authentication: Yes
+* Require Authorization: No
+
+* Request
+
+  * Method: PUT
+  * URL: /api/reminders/{reminder_id}
+  * Headers:
+     * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "todo_id": 789
+    }
+    ```
+
+* Successful Response
+
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Response Body:
+
+```json
+{
+  "id": 123,
+  "todo_id": 789,
+  "created_at": "2023-06-19 12:00:00",
+  "updated_at": "2023-06-19 13:00:00"
+}
+```
+### Delete a Reminder
+
+Deletes a specific reminder.
+
+* Require Authentication: Yes
+* Require Authorization: No
+
+* Request
+
+  * Method: DELETE
+  * URL: /api/reminders/{reminder_id}
+
+* Successful Response
+
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Response Body:
+
+```json
+{
+  "message": "Reminder with ID 123 has been deleted successfully."
+}
+```
+
+### Get All Reminders for a Specific User
+
+Retrieves all reminders associated with a specific user.
+
+* Require Authentication: Yes
+* Require Authorization: No
+
+* Request
+
+  * Method: GET
+  * URL: /api/todos/{user_id}/reminders
+
+* Successful Response
+
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Response Body:
+
+```json
+{
+  "user_id": 123,
+  "reminders": [
+    {
+      "id": 789,
+      "todo_id": 456,
+      "created_at": "2023-06-19 12:00:00",
+      "updated_at": "2023-06-19 12:00:00"
+    },
+    {
+      "id": 987,
+      "todo_id": 654,
+      "created_at": "2023-06-19 13:00:00",
+      "updated_at": "2023-06-19 13:00:00"
+    }
+  ]
+}
+```
+
+
