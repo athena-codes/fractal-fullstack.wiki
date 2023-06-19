@@ -161,7 +161,7 @@ Authenticate and log in a user.
     "created_at": "06/15/2023",
     "updated_at": "06/15/2023"
    }
-    ```
+  ```
 
 * Error Response: Invalid credentials
 
