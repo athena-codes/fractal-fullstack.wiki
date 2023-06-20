@@ -120,6 +120,7 @@ Creates a new user, logs them in as the current user, and returns the current us
     "errors": {
         "name": "Name is required",
         "username": "Username is required",
+        "password": "Password is required",
         "email": "Invalid email address"
   } 
  }
@@ -294,7 +295,8 @@ Updates details of a specific goal.
     {
       "name": "Updated Goal",
       "description": "This is an updated goal.",
-      "end_date": "2023-07-15"
+      "end_date": "2023-07-15",
+      "timeframe": "20 days"
     }
     ```
 
