@@ -10,6 +10,9 @@
 # Daily Planner
 ![DailyPlanner-dd89f](https://github.com/athena-codes/fractal-fullstack/assets/107880032/2bb7d351-7926-4a8d-85e4-0447ba151d96)
 
+# Goal Overview 
+[]
+
 # Calendar 
 ![Calendar-0879c](https://github.com/athena-codes/fractal-fullstack/assets/107880032/96db5283-2269-4a5c-a978-1401f7940059)
 
