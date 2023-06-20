@@ -1,6 +1,6 @@
  Fractal
  ================
- A daily to-do planner and goal progress tracking application
+ A daily to-do planner and long term goal progress tracking application
 
 
 
