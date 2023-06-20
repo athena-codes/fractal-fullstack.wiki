@@ -27,8 +27,8 @@
 | created_at   | timestamp | not null                      |
 | updated_at   | timestamp | not null                      |
 
-## Goal Relationships
-* One-to-Many: A goal can have many todos (referenced by the goal_id in the "Todos" table).
+> ## Goal Relationships
+> * One-to-Many: A goal can have many todos (referenced by the goal_id in the "Todos" table).
 
 ***
 
@@ -46,10 +46,10 @@
 | created_at     | timestamp | not null                      |
 | updated_at     | timestamp | not null                      |
 
-## To-Do Relationships
-* Many-to-One: A todo belongs to a goal (referenced by the goal_id in the "Goals" table).
-* One-to-Many: A todo can have many reminders (referenced by the todo_id in the "Reminders" table).
-* One-to-Many: A todo can be associated with multiple time slots in the daily planner (referenced by the todo_id in the "DailyPlannerSlots" table).
+> ## To-Do Relationships
+> * Many-to-One: A todo belongs to a goal (referenced by the goal_id in the "Goals" table).
+> * One-to-Many: A todo can have many reminders (referenced by the todo_id in the "Reminders" table).
+> * One-to-Many: A todo can be associated with multiple time slots in the daily planner (referenced by the todo_id in the "DailyPlannerSlots" table).
 
 ***
 
@@ -61,8 +61,8 @@
 | created_at  | timestamp | not null                      |
 | updated_at  | timestamp | not null                      |
 
-## Reminder Relationships
-* Many-to-One: A reminder belongs to a todo (referenced by the todo_id in the "Todos" table).
+> ## Reminder Relationships
+> * Many-to-One: A reminder belongs to a todo (referenced by the todo_id in the "Todos" table).
 
 ***
 
@@ -75,8 +75,8 @@
 | created_at  | timestamp | not null                      |
 | updated_at  | timestamp | not null                      |
 
-## Daily Planner Relationships
-* One-to-Many: A daily planner can have many time slots (referenced by the daily_planner_id in the "DailyPlannerSlots" table).
+> ## Daily Planner Relationships
+> * One-to-Many: A daily planner can have many time slots (referenced by the daily_planner_id in the "DailyPlannerSlots" table).
 
 ***
 
@@ -92,6 +92,6 @@
 | updated_at        | timestamp | not null                      |
 
 > ## Daily Planner Slots Relationships
-* Many-to-One: A time slot belongs to a daily planner (referenced by the daily_planner_id in the "DailyPlanner" table).
-* Many-to-One: A time slot belongs to a todo (referenced by the todo_id in the "Todos" table).
+> * Many-to-One: A time slot belongs to a daily planner (referenced by the daily_planner_id in the "DailyPlanner" table).
+> * Many-to-One: A time slot belongs to a todo (referenced by the todo_id in the "Todos" table).
 
