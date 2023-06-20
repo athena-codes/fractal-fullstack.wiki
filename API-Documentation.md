@@ -4,7 +4,7 @@
 ##  User Authentication and Authorization
 ### All endpoints that require authentication
 
-All endpoints that require a current user to be logged in.
+> All endpoints that require a current user to be logged in.
 
 * Request: Endpoints that require authentication
 
@@ -22,9 +22,11 @@ All endpoints that require a current user to be logged in.
  }
 ```
 
+***
+
 ### All endpoints that require proper authorization
 
-All endpoints that require authentication and the current user does not have the correct role(s) or permission(s).
+> All endpoints that require authentication and the current user does not have the correct role(s) or permission(s).
 
 * Request: Endpoints that require proper authorization
 
@@ -42,10 +44,12 @@ All endpoints that require authentication and the current user does not have the
   }
 ```
 
+***
+
 ##  User Endpoints
 ###  Sign Up a User
 
-Creates a new user, logs them in as the current user, and returns the current user's information.
+> Creates a new user, logs them in as the current user, and returns the current user's information.
 
 * Require Authentication: No
 * Require Authorization: No
@@ -125,7 +129,7 @@ Creates a new user, logs them in as the current user, and returns the current us
 
 ###  Log In a User
 
-Authenticate and log in a user.
+> Authenticate and log in a user.
 
 * Require Authentication: No
 * Require Authorization: No
@@ -196,10 +200,12 @@ Authenticate and log in a user.
   }
 ```
 
+***
+
 ## Goal Endpoints
 ### Create a New Goal
 
-Creates a new goal for a user.
+> Creates a new goal for a user.
 
 * Require Authentication: Yes
 * Require Authorization: No
@@ -243,7 +249,7 @@ Creates a new goal for a user.
 
 ### Get goal details
 
-Retrieves details of a specific goal.
+> Retrieves details of a specific goal.
 
 - **Require Authentication**: Yes
 - **Require Authorization**: No
@@ -275,7 +281,7 @@ Retrieves details of a specific goal.
 
 ### Update Goal Details
 
-Updates details of a specific goal.
+> Updates details of a specific goal.
 
 * Require Authentication: Yes
 * Require Authorization: No
@@ -318,7 +324,7 @@ Updates details of a specific goal.
 ```
 ### Delete a Goal
 
-Deletes a specific goal.
+> Deletes a specific goal.
 
 * Require Authentication: Yes
 * Require Authorization: No
@@ -338,7 +344,7 @@ Deletes a specific goal.
 
 ### Get All Goals for current User
 
-Retrieves all goals associated with the current user.
+> Retrieves all goals associated with the current user.
 
 * Require Authentication: Yes
 * Require Authorization: No
@@ -380,10 +386,12 @@ Retrieves all goals associated with the current user.
 ]
 ```
 
+***
+
 ## To-Do Endpoints
 ### Create a New To-Do
 
-Creates a new to-do item.
+> Creates a new to-do item.
 
 * Require Authentication: Yes
 * Require Authorization: No
@@ -436,7 +444,7 @@ Creates a new to-do item.
 
 ### Get To-Do Details
 
-Retrieves details of a specific to-do item.
+> Retrieves details of a specific to-do item.
 
 * Require Authentication: Yes
 * Require Authorization: No
@@ -472,7 +480,7 @@ Retrieves details of a specific to-do item.
 
 ### Update To-Do Details
 
-Updates the details of a specific to-do item.
+> Updates the details of a specific to-do item.
 
 * Require Authentication: Yes
 * Require Authorization: No
@@ -522,9 +530,12 @@ Updates the details of a specific to-do item.
       "updated_at": "2023-06-19 11:30:00"
     }
     ```
+
+***
+
 ### Delete a To-Do
 
-Deletes a specific to-do item.
+> Deletes a specific to-do item.
 
 * Require Authentication: Yes
 * Require Authorization: No
@@ -548,7 +559,7 @@ Deletes a specific to-do item.
 ```
 ### Get All To-Dos for a Specific Goal
 
-Retrieves all to-do items associated with a specific goal.
+> Retrieves all to-do items associated with a specific goal.
 
 * Require Authentication: Yes
 * Require Authorization: No
@@ -599,7 +610,7 @@ Retrieves all to-do items associated with a specific goal.
 
 ### Get All To-Dos for current User
 
-Retrieves all to-do items associated with the current user.
+> Retrieves all to-do items associated with the current user.
 
 * Require Authentication: Yes
 * Require Authorization: No
@@ -646,10 +657,14 @@ Retrieves all to-do items associated with the current user.
   ]
 }
 ```
+
+
+***
+
 # Reminder Endpoints 
 ### Create a New Reminder
 
-Creates a new reminder for a specific to-do item.
+> Creates a new reminder for a specific to-do item.
 
 * Require Authentication: Yes
 * Require Authorization: No
@@ -686,7 +701,7 @@ Creates a new reminder for a specific to-do item.
 
 ### Get Reminder Details
 
-Retrieves the details of a specific reminder.
+> Retrieves the details of a specific reminder.
 
 * Require Authentication: Yes
 * Require Authorization: No
@@ -714,7 +729,7 @@ Retrieves the details of a specific reminder.
 
 ### Update Reminder Details
 
-Updates the details of a specific reminder.
+> Updates the details of a specific reminder.
 
 * Require Authentication: Yes
 * Require Authorization: No
@@ -750,7 +765,7 @@ Updates the details of a specific reminder.
 ```
 ### Delete a Reminder
 
-Deletes a specific reminder.
+> Deletes a specific reminder.
 
 * Require Authentication: Yes
 * Require Authorization: No
@@ -775,7 +790,7 @@ Deletes a specific reminder.
 
 ### Get All Reminders for current User
 
-Retrieves all reminders associated with the current user.
+> Retrieves all reminders associated with the current user.
 
 * Require Authentication: Yes
 * Require Authorization: No
@@ -811,10 +826,12 @@ Retrieves all reminders associated with the current user.
 }
 ```
 
+***
+
 # Daily Planner Endpoints
 ### Get Daily Planner for a Specific Date
 
-Retrieves the daily planner for a specific date.
+> Retrieves the daily planner for a specific date.
 
 * Require Authentication: Yes
 * Require Authorization: No
@@ -855,7 +872,7 @@ Retrieves the daily planner for a specific date.
 
 ### Get Time Slots for a Specific Daily Planner
 
-Retrieves the time slots for a specific daily planner.
+> Retrieves the time slots for a specific daily planner.
 
 * Require Authentication: Yes
 * Require Authorization: No
@@ -896,7 +913,7 @@ Retrieves the time slots for a specific daily planner.
 
 ### Add a To-Do to the Daily Planner for a Specific Date
 
-Adds a to-do to the daily planner for a specific date.
+> Adds a to-do to the daily planner for a specific date.
 
 * Require Authentication: Yes
 * Require Authorization: No
@@ -941,7 +958,7 @@ Adds a to-do to the daily planner for a specific date.
 
 ### Update a To-Do in the Daily Planner
 
-Updates a to-do in the daily planner.
+> Updates a to-do in the daily planner.
 
 * Require Authentication: Yes
 * Require Authorization: No
@@ -986,7 +1003,7 @@ Updates a to-do in the daily planner.
 
 ### Remove a To-Do from the Daily Planner
 
-Removes a to-do from the daily planner.
+> Removes a to-do from the daily planner.
 
 * Require Authentication: Yes
 * Require Authorization: No
