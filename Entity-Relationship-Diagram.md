@@ -81,7 +81,7 @@
 ***
 
 ## `daily planner slots`
-> | Column Name       | Data Type | Details                       |
+| Column Name       | Data Type | Details                       |
 |-------------------|-----------|-------------------------------|
 | id                | integer   | not null, primary key         |
 | start_time        | time      |                               |
@@ -91,7 +91,7 @@
 | created_at        | timestamp | not null                      |
 | updated_at        | timestamp | not null                      |
 
-## Daily Planner Slots Relationships
+> ## Daily Planner Slots Relationships
 * Many-to-One: A time slot belongs to a daily planner (referenced by the daily_planner_id in the "DailyPlanner" table).
 * Many-to-One: A time slot belongs to a todo (referenced by the todo_id in the "Todos" table).
 
