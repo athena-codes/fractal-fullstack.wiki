@@ -59,7 +59,7 @@
 * Many-to-One: A reminder belongs to a todo (referenced by the todo_id in the "Todos" table).
 
 
-## `Daily Planner`
+## `daily planner`
 | Column Name | Data Type | Details                       |
 |-------------|-----------|-------------------------------|
 | id          | integer   | not null, primary key         |
@@ -70,7 +70,7 @@
 ## Daily Planner Relationships
 * One-to-Many: A daily planner can have many time slots (referenced by the daily_planner_id in the "DailyPlannerSlots" table).
 
-## `Daily Planner Slots`
+## `daily planner slots`
 | Column Name       | Data Type | Details                       |
 |-------------------|-----------|-------------------------------|
 | id                | integer   | not null, primary key         |
