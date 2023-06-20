@@ -1,2 +1,23 @@
+# Signup 
+![SignupPage-43b4a](https://github.com/athena-codes/fractal-fullstack/assets/107880032/f4859848-5695-47e9-90ca-631e2f16050b)
 
-[export.pdf](https://github.com/athena-codes/fractal-fullstack/files/11794090/export.pdf)
+# Login
+![LoginPage-81e9d](https://github.com/athena-codes/fractal-fullstack/assets/107880032/75650c5c-81fc-48c7-b015-b459b4f7e315)
+
+# Daily Overview / Homepage
+![Home-ea90f](https://github.com/athena-codes/fractal-fullstack/assets/107880032/b5240a97-7f1e-46a7-b67a-14eae18470dd)
+
+# Daily Planner
+![DailyPlanner-dd89f](https://github.com/athena-codes/fractal-fullstack/assets/107880032/2bb7d351-7926-4a8d-85e4-0447ba151d96)
+
+# Calendar 
+![Calendar-0879c](https://github.com/athena-codes/fractal-fullstack/assets/107880032/96db5283-2269-4a5c-a978-1401f7940059)
+
+# Add New Goal 
+![NewGoal-6ebb3](https://github.com/athena-codes/fractal-fullstack/assets/107880032/ce8a9983-3199-4f69-a449-deab7fab9794)
+
+# Add New ToDo
+![Addnewtodo-da4b7](https://github.com/athena-codes/fractal-fullstack/assets/107880032/df410b8e-8190-45cf-aeda-64e1c69a1cd5)
+
+# Settings
+![Settings-5bd64](https://github.com/athena-codes/fractal-fullstack/assets/107880032/a92fe674-ade9-4770-a826-6dfc26ee388e)
