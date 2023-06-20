@@ -18,15 +18,15 @@ Fractal
 
 ## API Documentation
 
-The API documentation provides a detailed overview of the endpoints, request/response formats, and authentication mechanisms used in the Fractal application. Refer to the [API Documentation](api-documentation.md) for more information.
+The API documentation provides a detailed overview of the endpoints, request/response formats, and authentication mechanisms used in the Fractal application. Refer to the [API Documentation](https://github.com/athena-codes/fractal-fullstack/wiki/API-Documentation) for more information.
 
 ## Database Schema
 
-The database schema section outlines the structure and relationships of the database tables used in the Fractal application. Check out the [Database Schema](database-schema.md) for a comprehensive view of the database design.
+The database schema section outlines the structure and relationships of the database tables used in the Fractal application. Check out the [Database Schema](https://github.com/athena-codes/fractal-fullstack/wiki/Database-Schema) for a comprehensive view of the database design.
 
 ## User Stories
 
-User stories capture the specific needs and requirements of users interacting with the Fractal application. They help in understanding the desired functionality from a user's perspective. Refer to the [User Stories](user-stories.md) to get insights into the user-centered features and tasks.
+User stories capture the specific needs and requirements of users interacting with the Fractal application. They help in understanding the desired functionality from a user's perspective. Refer to the [User Stories](https://github.com/athena-codes/fractal-fullstack/wiki/User-Stories) to get insights into the user-centered features and tasks.
 
 ## MVP List
 
