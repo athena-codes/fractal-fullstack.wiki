@@ -14,7 +14,7 @@
 ![Calendar-0879c](https://github.com/athena-codes/fractal-fullstack/assets/107880032/96db5283-2269-4a5c-a978-1401f7940059)
 
 # Add New Goal 
-![NewGoal-6ebb3](https://github.com/athena-codes/fractal-fullstack/assets/107880032/ce8a9983-3199-4f69-a449-deab7fab9794)
+![Screenshot 2023-06-19 at 8 29 15 PM](https://github.com/athena-codes/fractal-fullstack/assets/107880032/6adedd59-aeab-4352-8934-7b3d831349fa)
 
 # Add New ToDo
 ![Addnewtodo-da4b7](https://github.com/athena-codes/fractal-fullstack/assets/107880032/df410b8e-8190-45cf-aeda-64e1c69a1cd5)
