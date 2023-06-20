@@ -20,7 +20,7 @@
 ![Screenshot 2023-06-19 at 8 29 15 PM](https://github.com/athena-codes/fractal-fullstack/assets/107880032/6adedd59-aeab-4352-8934-7b3d831349fa)
 
 # Add New ToDo
-![Addnewtodo-da4b7](https://github.com/athena-codes/fractal-fullstack/assets/107880032/df410b8e-8190-45cf-aeda-64e1c69a1cd5)
+![Screenshot 2023-06-19 at 8 34 24 PM](https://github.com/athena-codes/fractal-fullstack/assets/107880032/1152176e-a7ef-4ffc-af27-da3b8afeb924)
 
 # Settings
-![Settings-5bd64](https://github.com/athena-codes/fractal-fullstack/assets/107880032/a92fe674-ade9-4770-a826-6dfc26ee388e)
+![Screenshot 2023-06-19 at 8 34 38 PM](https://github.com/athena-codes/fractal-fullstack/assets/107880032/cce5629f-1e2d-4a45-b472-6429376b97e1)
