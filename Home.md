@@ -4,11 +4,11 @@ Fractal
 > **Fractal is a revolutionary app that effortlessly intertwines the art of daily task planning with the science of achieving long-term goals and building healthy habits, empowering you to conquer your daily to-do's while making tangible progress towards your larger aspirations!**
 
 
-> ![Screenshot 2023-06-19 at 4 00 24 PM](https://github.com/athena-codes/fractal-fullstack/assets/107880032/2b253c1e-ceea-4bd7-a93b-944934571b6b)
+![Screenshot 2023-06-19 at 4 00 24 PM](https://github.com/athena-codes/fractal-fullstack/assets/107880032/2b253c1e-ceea-4bd7-a93b-944934571b6b)
 ***
 
 
-Welcome to the Fractal Application Wiki! This is the central hub for all documentation related to the development and maintenance of the Fractal application.
+> Welcome to the Fractal Application Wiki! This is the central hub for all documentation related to the development and maintenance of the Fractal application.
 
 ## Table of Contents
 - [API Documentation](#api-documentation)
@@ -36,3 +36,5 @@ The MVP (Minimum Viable Product) list outlines the core features and functionali
 ## Wireframes
 
 Wireframes provide visual representations of the user interface and layout of the Fractal application. They help in understanding the overall structure and flow of the application. Take a look at the [Wireframes](wireframes.md) section to explore the interface mockups.
+
+***
