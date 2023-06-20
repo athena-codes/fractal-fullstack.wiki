@@ -7,8 +7,7 @@ Fractal
 ![Screenshot 2023-06-19 at 4 00 24 PM](https://github.com/athena-codes/fractal-fullstack/assets/107880032/2b253c1e-ceea-4bd7-a93b-944934571b6b)
 ***
 
-
-> Welcome to the Fractal Application Wiki! This is the central hub for all documentation related to the development and maintenance of the Fractal application.
+ Welcome to the Fractal Application Wiki! This is the central hub for all documentation related to the development and maintenance of the Fractal application.
 
 ## Table of Contents
 - [API Documentation](#api-documentation)
