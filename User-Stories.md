@@ -1,4 +1,4 @@
-## Login:
+## Login
 As a user,
 I want to be able to log in to my account, so that I can access my personalized information and features.
 
@@ -6,7 +6,7 @@ I want to be able to log in to my account, so that I can access my personalized 
 - I should be able to enter my username/email and password to log in.
 - Upon successful login, I should be redirected to the daily overview page.
 
-## Signup:
+## Signup
 As a user,
 I want to be able to create a new account,
 So that I can start using the application.
@@ -17,7 +17,7 @@ So that I can start using the application.
 - The profile picture should be stored on AWS (Amazon Web Services).
 - Upon successful signup, I should be redirected to the daily overview page.
 
-## Goals:
+## Goals
 As a user,
 I want to be able to set and manage my goals, so that I can track my progress and stay motivated.
 
@@ -29,7 +29,7 @@ I want to be able to set and manage my goals, so that I can track my progress an
 - I should be able to see the progress of my goals on the daily overview page. 
 - I should be able to update or delete goals as needed.
 
-## ToDo's:
+## ToDo's
 As a user,
 I want to be able to create and manage my to-do's, so that I can stay organized and accomplish my daily tasks efficiently.
 
@@ -40,7 +40,7 @@ I want to be able to create and manage my to-do's, so that I can stay organized 
 - I should be able to prioritize tasks by assigning them a priority level.
 - I should be able to update or delete tasks as needed.
 
-## Reminders:
+## Reminders
 As a user,
 I want to receive reminders for important tasks and events,
 So that I don't miss any deadlines or appointments.
@@ -50,7 +50,7 @@ So that I don't miss any deadlines or appointments.
 - A reminder should appear in the Reminders section of the Daily Overview page, and display the associated to-do's name and time slot. 
 - I should be able to update or delete reminders on to-do's as necessary. 
 
-## Daily Planner:
+## Daily Planner
 As a user, I want to plan and organize my day, so that I can efficiently manage my time and to-do's as well as track progress of my long-term goals.
 
 **Acceptance Criteria:**
