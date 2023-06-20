@@ -103,7 +103,7 @@ Creates a new user, logs them in as the current user, and returns the current us
     "message": "User already exists",
     "statusCode": 403,
     "errors": {
-        "email": "User with that email already exists"
+        "email": "User with that email/username already exists"
     }
     }
     ```
@@ -118,8 +118,8 @@ Creates a new user, logs them in as the current user, and returns the current us
 ```json
  {
     "errors": {
-        "firstName": "First Name is required",
-        "lastName": "Last Name is required",
+        "name": "Name is required",
+        "username": "Username is required",
         "email": "Invalid email address"
   } 
  }
@@ -216,10 +216,10 @@ Creates a new goal for a user.
 
 ```json
     {
-      "name": "Example Goal",
-      "description": "This is an example goal.",
-      "due_date": "2023-06-30",
-      "user_id": "123456789"
+     "title": "Example Goal",
+     "description": "This is an example goal.",
+     "end_date": "2023-07-18",
+     "timeframe": "1 month"
     }
 ```
 
@@ -237,7 +237,7 @@ Creates a new goal for a user.
     "description": "This is an example goal.",
     "end_date": "2023-07-18",
     "timeframe": "1 month"
-    "progress": "20%"
+    "progress": "0%"
     "created_at": "06/19/2023",
     "updated_at": "06/19/2023"
  }
@@ -268,8 +268,8 @@ Retrieves details of a specific goal.
   "title": "Example Goal",
   "description": "This is an example goal.",
   "end_date": "2023-07-18",
-  "timeframe": "1 month"
-  "progress": "20%"
+  "timeframe": "1 month",
+  "progress": "20%",
   "created_at": "06/19/2023",
   "updated_at": "06/19/2023"
 }
