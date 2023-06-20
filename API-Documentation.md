@@ -600,6 +600,55 @@ Retrieves all to-do items associated with a specific goal.
 }
 ```
 
+### Get All To-Dos for current User
+
+Retrieves all to-do items associated with the current user.
+
+* Require Authentication: Yes
+* Require Authorization: No
+
+* Request
+
+  * Method: GET
+  * URL: /api/todos
+
+* Successful Response
+
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Response Body:
+
+```json
+{
+  "todos": [
+    {
+      "id": 789,
+      "name": "Example To-Do 1",
+      "priority": 2,
+      "time_slot": "10:00 AM - 11:00 AM",
+      "description": "This is an example to-do item 1.",
+      "notes": "Remember to complete the task on time.",
+      "reminder": true,
+      "completed": false,
+      "created_at": "2023-06-19 10:30:00",
+      "updated_at": "2023-06-19 10:30:00"
+    },
+    {
+      "id": 987,
+      "name": "Example To-Do 2",
+      "priority": 1,
+      "time_slot": "2:00 PM - 3:00 PM",
+      "description": "This is an example to-do item 2.",
+      "notes": "Complete the task before the deadline.",
+      "reminder": false,
+      "completed": true,
+      "created_at": "2023-06-19 11:30:00",
+      "updated_at": "2023-06-19 11:30:00"
+    }
+  ]
+}
+```
 # Reminder Endpoints 
 ### Create a New Reminder
 
