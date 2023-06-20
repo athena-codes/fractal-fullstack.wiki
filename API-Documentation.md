@@ -988,37 +988,5 @@ Marks a to-do as completed in the daily planner.
 }
 ```
 
-### Set a Reminder for a To-Do in the Daily Planner
 
-Sets a reminder for a to-do in the daily planner.
-
-* Require Authentication: Yes
-* Require Authorization: No
-
-* Request
-
-  * Method: PUT
-  * URL: /api/daily-planner/todos/{todo_id}/reminder
-  * Headers:
-    * Content-Type: application/json
-  * Body:
-
-    ```json
-    {
-      "reminder_time": "2023-06-19 12:00:00"
-    }
-    ```
-
-* Successful Response
-
-  * Status Code: 200
-  * Headers:
-    * Content-Type: application/json
-  * Response Body:
-
-```json
-{
-  "message": "Reminder set successfully for the to-do in the daily planner."
-}
-```
 
