@@ -1,11 +1,11 @@
-## Login:
+## Login
 
 - Users can submit a login form with fields for username/email and password.
 - Implement a login authentication mechanism to validate user credentials.
 - Upon successful login, redirect the user to the daily overview page.
 
 
-## Signup:
+## Signup
 
 - Users can submit a signup form with fields for name, username, email, password, and profile picture.
 - Implement a registration process to create a new user account.
@@ -13,7 +13,7 @@
 - Upon successful signup, redirect the user to the daily overview page.
 
 
-## Goals:
+## Goals
 
 - User can create new goals with fields for title, description, and end date.
 - Automatically update the progress of goals based on completed associated to-do tasks.
@@ -22,7 +22,7 @@
 - Enable users to update or delete goals as needed.
 
 
-## ToDo's:
+## ToDo's
 
 - Users can create new to-do tasks with fields for name, description, and time slot.
 - Allow users to mark to-do tasks as completed or set reminders from the Daily Planner page.
@@ -32,13 +32,13 @@
 - Allow users to update or delete tasks as needed.
 
 
-## Reminders:
+## Reminders
 
 - Users can set reminders for specific to-do tasks.
 - Display reminders in the Reminders section of the Daily Overview page, showing the associated to-do's name and time slot.
 - Allow users to update or delete reminders on to-do tasks as necessary.
 
-## Daily Planner:
+## Daily Planner
 
 - Users can allocate time slots for different to-do's, creating a daily schedule visible in the Daily Planner page.
 - Enable users to drag and drop to-do tasks for intuitive organization and updating of to-do times.
