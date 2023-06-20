@@ -1,8 +1,5 @@
- Fractal
+ Fractal API Endpoints
  ================
- A daily to-do planner and long term goal progress tracking application
-
-
 
 ##  User Authentication and Authorization
 ### All endpoints that require authentication
