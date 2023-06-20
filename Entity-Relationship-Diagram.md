@@ -11,12 +11,6 @@
 | created_at         | timestamp | not null                      |
 | updated_at         | timestamp | not null                      |
 
-## User Relationships
-* One-to-Many: A user can have many goals (referenced by the goal_id in the "Goals" table).
-* One-to-Many: A user can have many todos (referenced by the goal_id in the "Todos" table).
-* One-to-Many: A user can have many reminders (referenced by the todo_id in the "Reminders" table).
-* One-to-Many: A user can have many daily planners (referenced by the daily_planner_id in the "DailyPlanner" table).
-
 
 ## `goals`
 | Column Name  | Data Type | Details                       |
@@ -49,7 +43,6 @@
 | updated_at     | timestamp | not null                      |
 
 ## To-Do Relationships
-* Many-to-One: A todo belongs to a user (referenced by the user_id in the "Users" table).
 * Many-to-One: A todo belongs to a goal (referenced by the goal_id in the "Goals" table).
 * One-to-Many: A todo can have many reminders (referenced by the todo_id in the "Reminders" table).
 * One-to-Many: A todo can be associated with multiple time slots in the daily planner (referenced by the todo_id in the "DailyPlannerSlots" table).
