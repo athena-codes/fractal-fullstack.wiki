@@ -727,9 +727,9 @@ Deletes a specific reminder.
 }
 ```
 
-### Get All Reminders for a Specific User
+### Get All Reminders for current User
 
-Retrieves all reminders associated with a specific user.
+Retrieves all reminders associated with the current user.
 
 * Require Authentication: Yes
 * Require Authorization: No
@@ -737,7 +737,7 @@ Retrieves all reminders associated with a specific user.
 * Request
 
   * Method: GET
-  * URL: /api/todos/{user_id}/reminders
+  * URL: /api/todos/reminders
 
 * Successful Response
 
@@ -748,7 +748,6 @@ Retrieves all reminders associated with a specific user.
 
 ```json
 {
-  "user_id": 123,
   "reminders": [
     {
       "id": 789,
