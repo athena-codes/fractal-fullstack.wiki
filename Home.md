@@ -30,10 +30,10 @@ User stories capture the specific needs and requirements of users interacting wi
 
 ## MVP List
 
-The MVP (Minimum Viable Product) list outlines the core features and functionality that must be implemented to create a basic version of the Fractal application. Review the [MVP List](mvp-list.md) to see the prioritized set of features for the initial release.
+The MVP (Minimum Viable Product) list outlines the core features and functionality that must be implemented to create a basic version of the Fractal application. Review the [MVP List](https://github.com/athena-codes/fractal-fullstack/wiki/MVP-List) to see the prioritized set of features for the initial release.
 
 ## Wireframes
 
-Wireframes provide visual representations of the user interface and layout of the Fractal application. They help in understanding the overall structure and flow of the application. Take a look at the [Wireframes](wireframes.md) section to explore the interface mockups.
+Wireframes provide visual representations of the user interface and layout of the Fractal application. They help in understanding the overall structure and flow of the application. Take a look at the [Wireframes](https://github.com/athena-codes/fractal-fullstack/wiki/Wireframe) section to explore the interface mockups.
 
 ***
