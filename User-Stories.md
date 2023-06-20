@@ -58,3 +58,13 @@ As a user, I want to plan and organize my day, so that I can efficiently manage 
 - I should be able to drag and drop to-do's to provide intuitive, interactive organization and updating of to-do times.
 - I should be able to view my schedule for the day from the Daily Planner page, and of the week or month from the Calendar page.
 - I should be able to make changes to the schedule by adding, editing, or deleting to-do's.
+
+## Settings
+As a user,
+I want to be able to access my account settings, so that I can edit my personalized information and features need be.
+
+**Acceptance Criteria:**
+- I should be able to update my user information in the 'Personal Info' section, including name, username or email.
+- I should be able to update my password and security information in the 'Password & Security' section, including changing my password by confirming the previous password.
+- From the settings tab, I should be able to toggle between the Light and Dark mode theme settings.
+- I should have the option to delete my account from the settings tab.
