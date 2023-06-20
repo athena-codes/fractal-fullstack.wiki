@@ -13,10 +13,9 @@ So that I can start using the application.
 
 **Acceptance Criteria:**
 - I should be able to provide my username, email, and password to create a new account.
-- After successful registration, I should receive a confirmation email.
-- I should be able to verify my email and activate my account.
+- I should be able to upload a profile picture from my local device.
+- The profile picture should be stored on AWS (Amazon Web Services).
 - Upon successful signup, I should be redirected to the daily overview page.
-
 
 ### Goals:
 As a user,
