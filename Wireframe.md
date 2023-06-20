@@ -5,7 +5,7 @@
 ![LoginPage-81e9d](https://github.com/athena-codes/fractal-fullstack/assets/107880032/75650c5c-81fc-48c7-b015-b459b4f7e315)
 
 # Daily Overview / Homepage
-![Home-ea90f](https://github.com/athena-codes/fractal-fullstack/assets/107880032/b5240a97-7f1e-46a7-b67a-14eae18470dd)
+![Screenshot 2023-06-19 at 8 54 41 PM](https://github.com/athena-codes/fractal-fullstack/assets/107880032/98eb094d-0bc9-4a6a-a89d-fab1ba4179cb)
 
 # Daily Planner
 ![DailyPlanner-dd89f](https://github.com/athena-codes/fractal-fullstack/assets/107880032/2bb7d351-7926-4a8d-85e4-0447ba151d96)
