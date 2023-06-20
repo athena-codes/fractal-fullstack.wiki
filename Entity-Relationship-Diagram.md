@@ -12,6 +12,8 @@
 | updated_at         | timestamp | not null                      |
 
 
+***
+
 ## `goals`
 | Column Name  | Data Type | Details                       |
 |--------------|-----------|-------------------------------|
@@ -27,6 +29,8 @@
 
 ## Goal Relationships
 * One-to-Many: A goal can have many todos (referenced by the goal_id in the "Todos" table).
+
+***
 
 ## `to-do's`
 | Column Name    | Data Type | Details                       |
@@ -47,6 +51,8 @@
 * One-to-Many: A todo can have many reminders (referenced by the todo_id in the "Reminders" table).
 * One-to-Many: A todo can be associated with multiple time slots in the daily planner (referenced by the todo_id in the "DailyPlannerSlots" table).
 
+***
+
 ## `reminders`
 | Column Name | Data Type | Details                       |
 |-------------|-----------|-------------------------------|
@@ -57,6 +63,8 @@
 
 ## Reminder Relationships
 * Many-to-One: A reminder belongs to a todo (referenced by the todo_id in the "Todos" table).
+
+***
 
 
 ## `daily planner`
@@ -70,8 +78,10 @@
 ## Daily Planner Relationships
 * One-to-Many: A daily planner can have many time slots (referenced by the daily_planner_id in the "DailyPlannerSlots" table).
 
+***
+
 ## `daily planner slots`
-| Column Name       | Data Type | Details                       |
+> | Column Name       | Data Type | Details                       |
 |-------------------|-----------|-------------------------------|
 | id                | integer   | not null, primary key         |
 | start_time        | time      |                               |
