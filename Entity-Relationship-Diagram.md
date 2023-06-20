@@ -18,7 +18,7 @@
 * One-to-Many: A user can have many daily planners (referenced by the daily_planner_id in the "DailyPlanner" table).
 
 
-**Goals**
+## `goals`
 | Column Name  | Data Type | Details                       |
 |--------------|-----------|-------------------------------|
 | id           | integer   | not null, primary key         |
@@ -31,7 +31,10 @@
 | created_at   | timestamp | not null                      |
 | updated_at   | timestamp | not null                      |
 
-**Todos**
+## Goal Relationships
+* One-to-Many: A goal can have many todos (referenced by the goal_id in the "Todos" table).
+
+## `to-do's`
 | Column Name    | Data Type | Details                       |
 |----------------|-----------|-------------------------------|
 | id             | integer   | not null, primary key         |
@@ -45,7 +48,13 @@
 | created_at     | timestamp | not null                      |
 | updated_at     | timestamp | not null                      |
 
-**Reminders**
+## To-Do Relationships
+* Many-to-One: A todo belongs to a user (referenced by the user_id in the "Users" table).
+* Many-to-One: A todo belongs to a goal (referenced by the goal_id in the "Goals" table).
+* One-to-Many: A todo can have many reminders (referenced by the todo_id in the "Reminders" table).
+* One-to-Many: A todo can be associated with multiple time slots in the daily planner (referenced by the todo_id in the "DailyPlannerSlots" table).
+
+## `reminders`
 | Column Name | Data Type | Details                       |
 |-------------|-----------|-------------------------------|
 | id          | integer   | not null, primary key         |
@@ -53,7 +62,11 @@
 | created_at  | timestamp | not null                      |
 | updated_at  | timestamp | not null                      |
 
-**DailyPlanner**
+## Reminder Relationships
+* Many-to-One: A reminder belongs to a todo (referenced by the todo_id in the "Todos" table).
+
+
+## `Daily Planner`
 | Column Name | Data Type | Details                       |
 |-------------|-----------|-------------------------------|
 | id          | integer   | not null, primary key         |
@@ -61,7 +74,10 @@
 | created_at  | timestamp | not null                      |
 | updated_at  | timestamp | not null                      |
 
-**DailyPlannerSlots**
+## Daily Planner Relationships
+* One-to-Many: A daily planner can have many time slots (referenced by the daily_planner_id in the "DailyPlannerSlots" table).
+
+## `Daily Planner Slots`
 | Column Name       | Data Type | Details                       |
 |-------------------|-----------|-------------------------------|
 | id                | integer   | not null, primary key         |
@@ -71,3 +87,8 @@
 | todo_id           | integer   | not null fk (Todos.id)        |
 | created_at        | timestamp | not null                      |
 | updated_at        | timestamp | not null                      |
+
+## Daily Planner Slots Relationships
+* Many-to-One: A time slot belongs to a daily planner (referenced by the daily_planner_id in the "DailyPlanner" table).
+* Many-to-One: A time slot belongs to a todo (referenced by the todo_id in the "Todos" table).
+
