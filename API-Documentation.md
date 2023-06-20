@@ -18,12 +18,12 @@ All endpoints that require a current user to be logged in.
       * Content-Type: application/json
     * Body:
 
-    ```json
-    {
+```json
+ {
     "message": "Authentication required",
     "statusCode": 401
-    }
-    ```
+ }
+```
 
 ### All endpoints that require proper authorization
 
@@ -38,12 +38,12 @@ All endpoints that require authentication and the current user does not have the
     * Content-Type: application/json
   * Body:
 
-    ```json
-    {
+```json
+ {
     "message": "Forbidden",
     "statusCode": 403
-    }
-    ```
+  }
+```
 
 ##  User Endpoints
 ###  Sign Up a User
@@ -61,16 +61,16 @@ Creates a new user, logs them in as the current user, and returns the current us
      * Content-Type: application/json
   * Body:
 
-    ```json
-    {
+```json
+ {
     "name": "Demo User",
     "username": "demouser"
     "email": "demo_user@gmail.com",
     "password": "password",
     "dark_mode_enabled": "true",
     "profile_picture_url": "example.jpg"
-    }
-    ```
+ }
+```
 * Successful Response
 
   * Status Code: 200
@@ -115,15 +115,15 @@ Creates a new user, logs them in as the current user, and returns the current us
     * Content-Type: application/json
   * Response Body:
 
-    ```json
-    {
+```json
+ {
     "errors": {
         "firstName": "First Name is required",
         "lastName": "Last Name is required",
         "email": "Invalid email address"
-    }
-    }
-    ```
+  } 
+ }
+```
 
 ###  Log In a User
 
@@ -139,12 +139,13 @@ Authenticate and log in a user.
   * Headers:
     * Content-Type: application/json
   * Body:
-    ```json
-    {
+
+```json
+ {
     "credential": "demouser",
     "password": "password"
-    }
-    ```
+  }
+```
 
 * Successful Response
 
@@ -153,8 +154,8 @@ Authenticate and log in a user.
     * Content-Type: application/json
   * Response Body:
 
-    ```json
-    {
+```json
+  {
       "name": "Demo User",
       "username": "demouser"
       "email": "demo_user@gmail.com",
@@ -163,8 +164,8 @@ Authenticate and log in a user.
       "profile_picture_url": "example.jpg"
       "created_at": "06/15/2023",
       "updated_at": "06/15/2023"
-    }
-    ```
+  }
+```
 
 * Error Response: Invalid credentials
 
@@ -173,13 +174,13 @@ Authenticate and log in a user.
     * Content-Type: application/json
   * Response Body:
 
-    ```json
-    {
+```json
+  {
     "errors": [
         "password : Invalid credentials."
     ]
-    }
-    ```
+  }
+```
 
 * Error response: Body validation errors
 
@@ -188,14 +189,14 @@ Authenticate and log in a user.
     * Content-Type: application/json
   * Response Body:
 
-    ```json
+ ```json
     {
     "errors": [
-        "email : Email is required.",
+        "credential : Username or Email is required.",
         "password : Password is required."
     ]
-    }
-    ```
+  }
+```
 
 ## Goal Endpoints
 ### Create a New Goal
@@ -213,14 +214,14 @@ Creates a new goal for a user.
      * Content-Type: application/json
   * Body:
 
-    ```json
+```json
     {
       "name": "Example Goal",
       "description": "This is an example goal.",
       "due_date": "2023-06-30",
       "user_id": "123456789"
     }
-    ```
+```
 
 * Successful Response
 
@@ -230,16 +231,16 @@ Creates a new goal for a user.
   * Response Body:
 
 ```json
-{
-  "id": "987654321",
-  "title": "Example Goal",
-  "description": "This is an example goal.",
-  "end_date": "2023-07-18",
-  "timeframe": "1 month"
-  "progress": "20%"
-  "created_at": "06/19/2023",
-  "updated_at": "06/19/2023"
-}
+ {
+    "id": "987654321",
+    "title": "Example Goal",
+    "description": "This is an example goal.",
+    "end_date": "2023-07-18",
+    "timeframe": "1 month"
+    "progress": "20%"
+    "created_at": "06/19/2023",
+    "updated_at": "06/19/2023"
+ }
 ```
 
 ### Get goal details
