@@ -1,4 +1,5 @@
-**Users**
+## `users`
+
 | Column Name        | Data Type | Details                       |
 |--------------------|-----------|-------------------------------|
 | id                 | integer   | not null, primary key         |
@@ -9,6 +10,13 @@
 | dark_mode_enabled  | boolean   |                               |
 | created_at         | timestamp | not null                      |
 | updated_at         | timestamp | not null                      |
+
+## User Relationships
+* One-to-Many: A user can have many goals (referenced by the goal_id in the "Goals" table).
+* One-to-Many: A user can have many todos (referenced by the goal_id in the "Todos" table).
+* One-to-Many: A user can have many reminders (referenced by the todo_id in the "Reminders" table).
+* One-to-Many: A user can have many daily planners (referenced by the daily_planner_id in the "DailyPlanner" table).
+
 
 **Goals**
 | Column Name  | Data Type | Details                       |
