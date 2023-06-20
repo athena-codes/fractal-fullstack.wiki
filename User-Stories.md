@@ -67,4 +67,5 @@ I want to be able to access my account settings, so that I can edit my personali
 - I should be able to update my user information in the 'Personal Info' section, including name, username or email.
 - I should be able to update my password and security information in the 'Password & Security' section, including changing my password by confirming the previous password.
 - From the settings tab, I should be able to toggle between the Light and Dark mode theme settings.
+- I should be able to update my current profile photo using AWS uploading feature. 
 - I should have the option to delete my account from the settings tab.
