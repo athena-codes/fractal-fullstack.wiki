@@ -339,9 +339,9 @@ Deletes a specific goal.
 
 
 
-### Get All Goals for a User
+### Get All Goals for current User
 
-Retrieves all goals associated with a specific user.
+Retrieves all goals associated with the current user.
 
 * Require Authentication: Yes
 * Require Authorization: No
@@ -349,7 +349,7 @@ Retrieves all goals associated with a specific user.
 * Request
 
   * Method: GET
-  * URL: /api/users/{user_id}/goals
+  * URL: /api/goals
 
 * Successful Response
 
