@@ -240,8 +240,8 @@
     "title": "Example Goal",
     "description": "This is an example goal.",
     "end_date": "2023-07-18",
-    "timeframe": "1 month"
-    "progress": "0%"
+    "timeframe": "1 month",
+    "progress": "0%",
     "created_at": "06/19/2023",
     "updated_at": "06/19/2023"
  }
@@ -296,7 +296,7 @@
 
     ```json
     {
-      "name": "Updated Goal",
+      "title": "Updated Goal",
       "description": "This is an updated goal.",
       "end_date": "2023-07-15",
       "timeframe": "20 days"
