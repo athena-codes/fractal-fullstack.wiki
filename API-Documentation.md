@@ -910,3 +910,43 @@
   ]
 }
 ```
+## Note Endpoints
+
+### Create a New Note
+
+> Creates a new note for a user.
+
+- **Require Authentication**: Yes
+- **Require Authorization**: No
+
+**Request**
+
+- **Method**: POST
+- **URL**: `/api/notes`
+- **Headers**:
+  - Content-Type: application/json
+- **Body**:
+
+```json
+{
+"title": "Example Note",
+"content": "This is an example note."
+}
+```
+
+**Successful Response**
+
+- **Status Code**: 200
+- **Headers**:
+  - Content-Type: application/json
+- **Response Body**:
+
+```json
+{
+"id": "987654321",
+"title": "Example Note",
+"content": "This is an example note.",
+"created_at": "08/07/2023",
+"updated_at": "08/07/2023"
+}
+```
