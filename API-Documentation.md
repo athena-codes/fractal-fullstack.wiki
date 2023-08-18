@@ -910,8 +910,7 @@
   ]
 }
 ```
-## Note Endpoints
-
+#Note Endpoints
 ### Create a New Note
 
 > Creates a new note for a user.
@@ -950,3 +949,71 @@
 "updated_at": "08/07/2023"
 }
 ```
+
+## Note Endpoints
+
+### Create a New Note
+
+> Creates a new note for a user.
+
+- **Require Authentication**: Yes
+- **Require Authorization**: No
+
+**Request**
+
+- **Method**: POST
+- **URL**: `/api/notes`
+- **Headers**:
+  - Content-Type: application/json
+- **Body**:
+
+{
+"title": "Example Note",
+"content": "This is an example note."
+}
+
+markdown
+Copy code
+
+**Successful Response**
+
+- **Status Code**: 200
+- **Headers**:
+  - Content-Type: application/json
+- **Response Body**:
+
+{
+"id": "987654321",
+"title": "Example Note",
+"content": "This is an example note.",
+"created_at": "08/07/2023",
+"updated_at": "08/07/2023"
+}
+
+
+### Get Note Details
+
+> Retrieves details of a specific note.
+
+- **Require Authentication**: Yes
+- **Require Authorization**: No
+
+**Request**
+
+- **Method**: GET
+- **URL**: `/api/notes/{note_id}`
+
+**Successful Response**
+
+- **Status Code**: 200
+- **Headers**:
+  - Content-Type: application/json
+- **Response Body**:
+
+{
+"id": "987654321",
+"title": "Example Note",
+"content": "This is an example note.",
+"created_at": "08/07/2023",
+"updated_at": "08/07/2023"
+}
