@@ -31,6 +31,13 @@
 - Users can view a monthly glance at their to-do's from the calendar page.
 - Allow users to update or delete tasks as needed.
 
+## Notes
+
+- Users can create notes with fields for title and content.
+- Allow users create a new note directly from Daily Overview page and redirect to Your Notes page.
+- Display a list of notes on the Your Notes page.
+- Allow users to update or delete notes as needed.
+
 
 ## Reminders
 
