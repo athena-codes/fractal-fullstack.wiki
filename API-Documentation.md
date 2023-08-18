@@ -1018,3 +1018,57 @@
 "updated_at": "08/07/2023"
 }
 ```
+### Delete a Note
+
+> Deletes a specific note.
+
+- **Require Authentication**: Yes
+- **Require Authorization**: No
+
+**Request**
+
+- **Method**: DELETE
+- **URL**: `/api/notes/{note_id}`
+
+**Successful Response**
+
+- **Status Code**: 200
+- **Headers**:
+  - Content-Type: application/json
+
+### Get All Notes for Current User
+
+> Retrieves all notes associated with the current user.
+
+- **Require Authentication**: Yes
+- **Require Authorization**: No
+
+**Request**
+
+- **Method**: GET
+- **URL**: `/api/notes`
+
+**Successful Response**
+
+- **Status Code**: 200
+- **Headers**:
+  - Content-Type: application/json
+- **Response Body**:
+```json
+[
+{
+"id": "987654321",
+"title": "Example Note",
+"content": "This is an example note.",
+"created_at": "08/07/2023",
+"updated_at": "08/07/2023"
+},
+{
+"id": "987654322",
+"title": "Example Note 2",
+"content": "This is another example note.",
+"created_at": "08/07/2023",
+"updated_at": "08/07/2023"
+}
+]
+```
