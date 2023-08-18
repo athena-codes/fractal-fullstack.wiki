@@ -103,8 +103,8 @@
 | user_id      | integer   | not null fk (users.id)    |
 | content      | string    | not null                  |
 | title        | string    | not null                  |
-| created_at   | datetime  | default: current datetime |
-| updated_at   | datetime  | default: current datetime |
+| created_at   | timestamp | not null                  |
+| updated_at   | timestamp | not null                  |
 
 > ## Notes Relationships
 > * Many-to-One: A note belongs to a user (referenced by the user_id in the "users" table).
