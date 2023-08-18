@@ -95,4 +95,17 @@
 > * Many-to-One: A time slot belongs to a daily planner (referenced by the daily_planner_id in the "DailyPlanner" table).
 > * Many-to-One: A time slot belongs to a todo (referenced by the todo_id in the "Todos" table).
 
+## `notes`
+
+| Column Name  | Data Type | Details                   |
+|--------------|-----------|---------------------------|
+| id           | integer   | not null, primary key     |
+| user_id      | integer   | not null fk (users.id)    |
+| content      | string    | not null                  |
+| title        | string    | not null                  |
+| created_at   | datetime  | default: current datetime |
+| updated_at   | datetime  | default: current datetime |
+
+> ## Notes Relationships
+> * Many-to-One: A note belongs to a user (referenced by the user_id in the "users" table).
 
