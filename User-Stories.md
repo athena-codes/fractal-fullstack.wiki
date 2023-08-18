@@ -40,6 +40,16 @@ I want to be able to create and manage my to-do's, so that I can stay organized 
 - I should be able to prioritize tasks by assigning them a priority level.
 - I should be able to update or delete tasks as needed.
 
+## Notes
+As a user,
+I want to be able to create and manage my notes, so I can jot down ideas or thoughts readily available to view at my convenience.
+
+**Acceptance Criteria:**
+- I should be able to create new notes and provide a title and content body.
+- I should be able to create a new note right from the Daily Overview (homepage) page. 
+- I should be able to view a list of all my notes from the Your Notes tab.
+- I should be able to update or delete notes as needed.
+
 ## Reminders
 As a user,
 I want to receive reminders for important tasks and events,
