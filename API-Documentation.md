@@ -1018,6 +1018,8 @@
 "updated_at": "08/07/2023"
 }
 ```
+
+
 ### Delete a Note
 
 > Deletes a specific note.
@@ -1035,6 +1037,7 @@
 - **Status Code**: 200
 - **Headers**:
   - Content-Type: application/json
+
 
 ### Get All Notes for Current User
 
