@@ -38,6 +38,7 @@
 - Display reminders in the Reminders section of the Daily Overview page, showing the associated to-do's name and time slot.
 - Allow users to update or delete reminders on to-do tasks as necessary.
 
+
 ## Daily Planner
 
 - Users can allocate time slots for different to-do's, creating a daily schedule visible in the Daily Planner page.
