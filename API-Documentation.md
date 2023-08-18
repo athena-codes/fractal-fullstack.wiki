@@ -979,3 +979,42 @@
 "updated_at": "08/07/2023"
 }
 ```
+
+### Update Note Details
+
+> Updates details of a specific note.
+
+- **Require Authentication**: Yes
+- **Require Authorization**: No
+
+**Request**
+
+- **Method**: PUT
+- **URL**: `/api/notes/{note_id}`
+- **Headers**:
+  - Content-Type: application/json
+- **Body**:
+
+```json
+{
+"title": "Updated Note",
+"content": "This is an updated note."
+}
+```
+
+**Successful Response**
+
+- **Status Code**: 200
+- **Headers**:
+  - Content-Type: application/json
+- **Response Body**:
+
+```json
+{
+"id": "987654321",
+"title": "Updated Note",
+"content": "This is an updated note.",
+"created_at": "08/07/2023",
+"updated_at": "08/07/2023"
+}
+```
